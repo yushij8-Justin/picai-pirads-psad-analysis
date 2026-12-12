@@ -1,0 +1,73 @@
+{
+  "centers": {
+    "PCNN": {
+      "all_records": 350,
+      "cross_center_patients_excluded": 0,
+      "histopath_recorded": 350,
+      "histopath_type_all_records": {
+        "MRBx": 201,
+        "RP": 6,
+        "SysBx": 142,
+        "SysBx+MRBx": 1
+      },
+      "identifiers_available": 350,
+      "invalid_or_missing_case_isup": 0,
+      "negative": 227,
+      "pirads_valid": 334,
+      "positive": 96,
+      "psa_available": 341,
+      "selected_patients": 323,
+      "structurally_eligible_records": 334,
+      "valid_outcome_patients": 323,
+      "volume_positive": 334
+    },
+    "RUMC": {
+      "all_records": 800,
+      "cross_center_patients_excluded": 0,
+      "histopath_recorded": 485,
+      "histopath_type_all_records": {
+        "MRBx": 368,
+        "SysBx": 7,
+        "SysBx+MRBx": 110,
+        "missing_or_other": 315
+      },
+      "identifiers_available": 485,
+      "invalid_or_missing_case_isup": 0,
+      "negative": 240,
+      "pirads_valid": 473,
+      "positive": 230,
+      "psa_available": 480,
+      "selected_patients": 470,
+      "structurally_eligible_records": 473,
+      "valid_outcome_patients": 470,
+      "volume_positive": 473
+    },
+    "ZGT": {
+      "all_records": 350,
+      "cross_center_patients_excluded": 0,
+      "histopath_recorded": 197,
+      "histopath_type_all_records": {
+        "MRBx": 11,
+        "RP": 19,
+        "SysBx": 68,
+        "SysBx+MRBx": 99,
+        "missing_or_other": 153
+      },
+      "identifiers_available": 197,
+      "invalid_or_missing_case_isup": 0,
+      "negative": 112,
+      "pirads_valid": 190,
+      "positive": 77,
+      "psa_available": 193,
+      "selected_patients": 189,
+      "structurally_eligible_records": 190,
+      "valid_outcome_patients": 189,
+      "volume_positive": 190
+    }
+  },
+  "cross_center_unique_patients_excluded": 0,
+  "sap_sha256": "5260b9d084090502717ffc2baf8b65d17efe838da964670b5803281ead902998",
+  "source_sha256": "23eab23790886258440b4af2842733332003f2c59f0a007b1e7b6b44572cf0ae",
+  "status": "final patient selection and outcome flow",
+  "total_source_records": 1500
+}

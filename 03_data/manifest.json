@@ -1,0 +1,18 @@
+{
+  "status": "source_version_locked; final_outcome_flow_complete",
+  "study": "PI-CAI routine PI-RADS plus calculated PSA density",
+  "source_url": "https://raw.githubusercontent.com/DIAGNijmegen/picai_labels/main/clinical_information/marksheet.csv",
+  "local_path": "03_data/raw/marksheet.csv",
+  "git_blob_sha": "8c0e1ab6693edcc721375209d759032d0d5c6cce",
+  "sha256": "23eab23790886258440b4af2842733332003f2c59f0a007b1e7b6b44572cf0ae",
+  "bytes": 97708,
+  "records": 1500,
+  "unique_patient_ids": 1476,
+  "raw_data_gitignored": true,
+  "patient_level_export": false,
+  "sap_freeze_commit": "a4b298a34ea88bb9465267643b229a54e6d96ca9",
+  "sap_sha256": "5260b9d084090502717ffc2baf8b65d17efe838da964670b5803281ead902998",
+  "final_flow": "03_data/flow.json",
+  "analysis_status": "04_analysis/results/run_status.json",
+  "verification": "Source and SAP SHA-256 matched the frozen records; final patient selection and outcome flow produced after the synthetic-data test"
+}
