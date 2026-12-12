@@ -1,0 +1,17 @@
+center,histopath_type,n
+PCNN,SysBx,135
+PCNN,MRBx,182
+PCNN,SysBx+MRBx,1
+PCNN,RP,5
+RUMC,SysBx,7
+RUMC,MRBx,355
+RUMC,SysBx+MRBx,108
+RUMC,RP,0
+ZGT,SysBx,66
+ZGT,MRBx,11
+ZGT,SysBx+MRBx,95
+ZGT,RP,17
+overall,SysBx,208
+overall,MRBx,548
+overall,SysBx+MRBx,204
+overall,RP,22

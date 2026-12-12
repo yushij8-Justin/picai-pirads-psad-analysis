@@ -1,0 +1,53 @@
+{
+  "all_centers_nonnegative": true,
+  "bootstrap_repetitions": 2000,
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "prespecified_magnitude_reached": true,
+  "primary_bootstrap": {
+    "failed_bootstrap": 0,
+    "interval_reportable": true,
+    "requested_bootstrap": 2000,
+    "seed": 20261211,
+    "successful_bootstrap": 2000
+  },
+  "primary_status": "AVERAGE_GAIN_SUPPORTED",
+  "s3_final_flow_created": true,
+  "sap_sha256": "5260b9d084090502717ffc2baf8b65d17efe838da964670b5803281ead902998",
+  "scipy": "1.18.1",
+  "seed": 20261211,
+  "sensitivity_analyses": {
+    "biopsy_only": {
+      "bootstrap": {
+        "failed_bootstrap": 0,
+        "interval_reportable": true,
+        "requested_bootstrap": 2000,
+        "seed": 20261211,
+        "successful_bootstrap": 2000
+      },
+      "status": "estimated"
+    },
+    "computed_psad_same_subset": {
+      "bootstrap": {
+        "failed_bootstrap": 0,
+        "interval_reportable": true,
+        "requested_bootstrap": 2000,
+        "seed": 20261211,
+        "successful_bootstrap": 2000
+      },
+      "status": "estimated"
+    },
+    "reported_psad": {
+      "bootstrap": {
+        "failed_bootstrap": 0,
+        "interval_reportable": true,
+        "requested_bootstrap": 2000,
+        "seed": 20261211,
+        "successful_bootstrap": 2000
+      },
+      "status": "estimated"
+    }
+  },
+  "source_sha256": "23eab23790886258440b4af2842733332003f2c59f0a007b1e7b6b44572cf0ae",
+  "statsmodels": "0.15.0"
+}
