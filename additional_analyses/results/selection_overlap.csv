@@ -1,0 +1,5 @@
+center,exams,patients,with_record,without_record,in_both_groups,multiple_exams,excess_exams
+All,1500,1476,1016,463,3,23,24
+PCNN,350,338,338,0,0,11,12
+RUMC,800,792,482,311,1,8,8
+ZGT,350,346,196,152,2,4,4
