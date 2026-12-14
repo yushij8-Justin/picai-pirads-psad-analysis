@@ -1,0 +1,13 @@
+encoding,held_out,point,successful_folds,empty,pure,separation_check,numerical_failure
+numeric,PCNN,ok,2000,0,0,0,0
+numeric,RUMC,ok,2000,0,0,0,0
+numeric,ZGT,ok,2000,0,0,0,0
+five_mle,PCNN,single_outcome_level,0,786,1214,0,0
+five_mle,RUMC,ok,1251,0,749,0,0
+five_mle,ZGT,ok,1283,0,717,0,0
+five_smoothed,PCNN,ok,2000,0,0,0,0
+five_smoothed,RUMC,ok,2000,0,0,0,0
+five_smoothed,ZGT,ok,2000,0,0,0,0
+four_mle,PCNN,ok,1961,0,39,0,0
+four_mle,RUMC,ok,1961,0,39,0,0
+four_mle,ZGT,ok,1999,0,1,0,0

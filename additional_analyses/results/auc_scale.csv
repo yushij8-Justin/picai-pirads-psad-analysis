@@ -1,0 +1,4 @@
+estimand,statistic,source_auc_units,auc_units,percentage_points
+equal_center_mean,estimate,0.03156638051928706,0.0316,3.16
+equal_center_mean,lower_95,0.018453567734648447,0.0185,1.85
+equal_center_mean,upper_95,0.04528114090477528,0.0453,4.53
