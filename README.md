@@ -12,8 +12,11 @@ This repository accompanies a manuscript in preparation. The numerical results h
 - `04_analysis/prepare_reporting.py`, `summarize_cohort.py`, `check_outputs.py`: aggregate reporting and consistency checks.
 - `04_analysis/results/`: aggregate results from the frozen run; no patient rows, IDs or individual predictions.
 - `05_figures/make_figures.py`: recreates cohort-flow and AUC-difference figures from aggregate results.
+- [Additional analyses and revised figures](additional_analyses/README.md) provides the post hoc sampling comparisons and PI-RADS sensitivity analyses, an interpretation of the AUC difference, and code to redraw both figures. These analyses supplement the original plan. The frozen plan and original analysis remain unchanged.
 
 ## Reproduce
+
+For the supplementary analyses and revised plots, follow the [reproduction instructions](additional_analyses/README.md) after setting up the original data and environment below.
 
 Use Python 3.12. The package versions used in the analysis are pinned in `requirements.txt`.
 
